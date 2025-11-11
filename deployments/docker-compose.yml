@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  chroma:
+    image: chromadb/chromadb:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - "CHROMA_DB_IMPL=duckdb+parquet"
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"

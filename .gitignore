@@ -1,0 +1,30 @@
+# Python cache and build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# IDE configs
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+
+# ChromaDB local database
+chroma_db/
+chroma/
+chroma_db_content/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
